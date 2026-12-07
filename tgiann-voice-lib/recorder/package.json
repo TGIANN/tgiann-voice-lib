@@ -1,0 +1,17 @@
+{
+  "name": "tgiann-voice-lib-src",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bunx --bun tsdown && bun -e \"require('node:fs').copyFileSync('node_modules/opusscript/build/opusscript_native_wasm.wasm', '../server/opusscript_native_wasm.wasm')\""
+  },
+  "dependencies": {
+    "opusscript": "^0.0.8"
+  },
+  "devDependencies": {
+    "@citizenfx/server": "latest",
+    "@types/node": "^22",
+    "tsdown": "^0.22.0",
+    "typescript": "^6.0.3"
+  }
+}
